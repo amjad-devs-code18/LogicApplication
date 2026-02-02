@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;in.manish&apos; to &apos;in.amjad&apos;&#x0A;- Original project: &apos;FileHandling&apos;&#x0A;- Original element: &apos;FileHandling/src/in.manish&apos;&#x0A;- Renamed element: &apos;FileHandling/src/in.amjad&apos;&#x0A;- Update references to refactored element&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;in.manish&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src&lt;in.manish" name="in.amjad" qualified="false" references="true" stamp="1756373604657" textual="false" version="1.0"/>
+</session>
